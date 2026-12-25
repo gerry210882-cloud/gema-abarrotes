@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f4d3a">
+  <title>Gema | Abarrotes, vinos y licores</title>
+  <meta name="description" content="Abarrotes, vinos y licores Gema. Todo para tu mesa, tu despensa y tu celebración.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Gema">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Gema inicio">
+      <span class="brand-mark">G</span>
+      <span><strong>GEMA</strong><small>ABARROTES · VINOS · LICORES</small></span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="#categorias">Categorías</a>
+      <a href="#destacados">Destacados</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="cart-button" href="#destacados" aria-label="Ver productos">
+      <span>Ver productos</span>
+      <b id="cartCount">0</b>
+    </a>
+    <button class="install-button" id="installButton" type="button" hidden>Instalar app</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow" data-edit="eyebrow">Tu tienda de confianza</p>
+        <h1 data-edit="title">Lo necesario.<br><em>Lo especial.</em></h1>
+        <p class="hero-text" data-edit="heroText">Despensa completa, buenos vinos y licores para celebrar sin complicaciones.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#destacados">Ver productos</a>
+          <a class="button secondary" href="#contacto">Ubicación y horario</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Selección de productos Gema">
+        <div class="sun"></div>
+        <div class="bottle bottle-left"><span></span></div>
+        <div class="bottle bottle-right"><span></span></div>
+        <div class="glass"><span></span></div>
+        <div class="grocery-bag">
+          <div class="bag-label">GEMA</div>
+          <div class="bag-item item-one"></div>
+          <div class="bag-item item-two"></div>
+        </div>
+        <div class="leaves leaves-left"></div>
+        <div class="leaves leaves-right"></div>
+      </div>
+    </section>
+
+    <section class="categories" id="categorias">
+      <article>
+        <span class="category-icon">◉</span>
+        <div><strong>Abarrotes</strong><small>Despensa y hogar</small></div>
+      </article>
+      <article>
+        <span class="category-icon wine">◆</span>
+        <div><strong>Vinos</strong><small>Tintos, blancos y rosados</small></div>
+      </article>
+      <article>
+        <span class="category-icon liquor">▰</span>
+        <div><strong>Licores</strong><small>Para toda ocasión</small></div>
+      </article>
+      <article>
+        <span class="category-icon">✦</span>
+        <div><strong>Promociones</strong><small>Buenas ofertas</small></div>
+      </article>
+    </section>
+
+    <section class="featured" id="destacados">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Selección del día</p>
+          <h2>Favoritos de Gema</h2>
+        </div>
+        <button class="text-button" id="clearCart" type="button">Vaciar selección</button>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image pantry"><span>GEMA</span></div>
+          <div class="product-info">
+            <p>Canasta básica</p>
+            <h3 data-product-name="0">Paquete despensa familiar</h3>
+            <strong data-product-price="0">$320</strong>
+            <button class="add-button" type="button" data-name="Paquete despensa familiar">Agregar</button>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image red-wine"><span>ROBLE</span></div>
+          <div class="product-info">
+            <p>Vino tinto</p>
+            <h3 data-product-name="1">Roble reserva</h3>
+            <strong data-product-price="1">$289</strong>
+            <button class="add-button" type="button" data-name="Roble reserva">Agregar</button>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image whiskey"><span>GEMA</span></div>
+          <div class="product-info">
+            <p>Licor</p>
+            <h3 data-product-name="2">Whisky selección</h3>
+            <strong data-product-price="2">$465</strong>
+            <button class="add-button" type="button" data-name="Whisky selección">Agregar</button>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image snacks"><span>COMPARTIR</span></div>
+          <div class="product-info">
+            <p>Antojitos</p>
+            <h3 data-product-name="3">Combo para compartir</h3>
+            <strong data-product-price="3">$185</strong>
+            <button class="add-button" type="button" data-name="Combo para compartir">Agregar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="service-strip" id="contacto">
+      <div>
+        <span>01</span>
+        <h3>Atención cercana</h3>
+        <p>Te ayudamos a encontrar lo que necesitas.</p>
+      </div>
+      <div>
+        <span>02</span>
+        <h3>Productos variados</h3>
+        <p>Lo de todos los días y algo especial.</p>
+      </div>
+      <div>
+        <span>03</span>
+        <h3>Compra fácil</h3>
+        <p>Visítanos o haz tu pedido por WhatsApp.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#inicio">
+      <span class="brand-mark">G</span>
+      <span><strong>GEMA</strong><small>ABARROTES · VINOS · LICORES</small></span>
+    </a>
+    <p data-edit="schedule">Horario: Lunes a domingo · 8:00 a 21:00</p>
+    <a class="whatsapp" data-edit="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
